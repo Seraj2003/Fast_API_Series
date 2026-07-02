@@ -7,7 +7,7 @@ auth_router = APIRouter(prefix="/auth")
 
 
 @auth_router.post("/login")
-async def login(body:LoginSchema, db: session = Depends(get_db)):
+async def login(body:LoginSchema,db: session = Depends(get_db)):
     return controller.get_login(body,db)
 
 

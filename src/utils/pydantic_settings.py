@@ -4,6 +4,7 @@ class Setting(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra='ignore')
     
     DB_URL: str
+    S_KEY:str
 
     
 settings=Setting()    
